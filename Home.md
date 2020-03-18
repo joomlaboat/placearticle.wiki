@@ -8,7 +8,7 @@ For example you publish the same text on several pages, and every time when you 
 
 1. You make changes in one article, and these changes appear automatically in all webpages that refers to that text.
 
-2. Save time = save money.
+2. Save time.
 
 Get entire article example:
 
